@@ -1,3 +1,3 @@
-## Changes in v1.0.13
+## Changes in v1.0.14
 
-- Make release workflow idempotent
+- fix(docker): rotate container logs at 50 MB and keep three files
